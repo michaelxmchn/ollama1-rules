@@ -1,0 +1,26 @@
+{
+  "computer": "ollama1",
+  "ip": "192.168.1.67",
+  "role": "web-server",
+  "permissions": {
+    "default": "readonly",
+    "admin_users": ["michael-waterbear"]
+  },
+  "channels": {
+    "discord": {
+      "enabled": true,
+      "default_permissions": "readonly",
+      "admin_override": true
+    }
+  },
+  "restrictions": {
+    "dangerous_commands": ["rm", "del", "format", "mkfs", "dd"],
+    "require_admin": ["chmod", "chown", "systemctl restart", "reboot", "shutdown"],
+    "blocked_paths": ["/etc/passwd", "/etc/shadow", "/boot"]
+  },
+  "welcome_message": {
+    "enabled": true,
+    "mode": "readonly",
+    "content": "🤖 ollama1 网页服务器 - 只读模式"
+  }
+}
